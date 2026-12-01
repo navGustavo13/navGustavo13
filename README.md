@@ -30,6 +30,7 @@ I build native apps with **Clean Architecture, TDD and end-to-end CI/CD** — fr
 |---|---|---|
 | **[GentleArc](https://apps.apple.com/mx/app/pillmate-medication-tracker/id6769806046)** | Medication tracker with streaks, charts and a home-screen widget | SwiftUI · SwiftData · WidgetKit · Swift Charts · 4 languages |
 | **[SimuPesos](https://apps.apple.com/mx/app/simupesos/id6818694137)** | Practice bank transfers and ATM use with fictitious money | SwiftUI · Supabase · local notifications · iPhone + iPad |
+| **[TramoAfín](https://apps.apple.com/mx/app/tramoaf%C3%ADn-tu-mejor-ruta/id6830732755)** | Personal route assistant that suggests the best transport combination from your own saved connections | SwiftUI · MapKit · SwiftData · graph algorithms · Clean Architecture |
 
 ### 🛠️ In progress
 
